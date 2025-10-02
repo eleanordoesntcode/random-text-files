@@ -1,0 +1,89 @@
+Oct 02 21:15:16 northern-nights systemd[1503]: Started copyparty.service - Copyparty!.
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX]    this is: copyparty 1.19.9
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX]  packed at: 2025-09-15, 00:23:51 UTC, 1757895831
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX] archive is: /home/eleanor/copyparty/copyparty-sfx.py
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX] python bin: /usr/bin/python3
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX] python ver: CPython 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX] found early
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX] jinja2: bundled
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX] pyftpd: bundled
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX] sfxdir: /home/eleanor/copyparty/temp-dir-extract/pe-copyparty.1000.808958.0
+Oct 02 21:15:16 northern-nights start.sh[50278]: [SFX] retcode Traceback (most recent call last):
+Oct 02 21:15:16 northern-nights start.sh[50278]:   File "/home/eleanor/copyparty/copyparty-sfx.py", line 277, in main
+Oct 02 21:15:16 northern-nights start.sh[50278]:     run(tmp, j2, ftp)
+Oct 02 21:15:16 northern-nights start.sh[50278]:     ~~~^^^^^^^^^^^^^^
+Oct 02 21:15:16 northern-nights start.sh[50278]:   File "/home/eleanor/copyparty/copyparty-sfx.py", line 217, in run
+Oct 02 21:15:16 northern-nights start.sh[50278]:     run_i(ld)
+Oct 02 21:15:16 northern-nights start.sh[50278]:     ~~~~~^^^^
+Oct 02 21:15:16 northern-nights start.sh[50278]:   File "/home/eleanor/copyparty/copyparty-sfx.py", line 229, in run_i
+Oct 02 21:15:16 northern-nights start.sh[50278]:     p()
+Oct 02 21:15:16 northern-nights start.sh[50278]:     ~^^
+Oct 02 21:15:16 northern-nights start.sh[50278]:   File "/home/eleanor/copyparty/temp-dir-extract/pe-copyparty.1000.808958.0/copyparty/__main__.py", line 2083, in main
+Oct 02 21:15:16 northern-nights start.sh[50278]:     SvcHub(al, dal, argv, "".join(printed)).run()
+Oct 02 21:15:16 northern-nights start.sh[50278]:     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Oct 02 21:15:16 northern-nights start.sh[50278]:   File "/home/eleanor/copyparty/temp-dir-extract/pe-copyparty.1000.808958.0/copyparty/svchub.py", line 310, in __init__
+Oct 02 21:15:16 northern-nights start.sh[50278]:     self.tcpsrv = TcpSrv(self)
+Oct 02 21:15:16 northern-nights start.sh[50278]:                   ~~~~~~^^^^^^
+Oct 02 21:15:16 northern-nights start.sh[50278]:   File "/home/eleanor/copyparty/temp-dir-extract/pe-copyparty.1000.808958.0/copyparty/tcpsrv.py", line 81, in __init__
+Oct 02 21:15:16 northern-nights start.sh[50278]:     self._listen(ipa, port)
+Oct 02 21:15:16 northern-nights start.sh[50278]:     ~~~~~~~~~~~~^^^^^^^^^^^
+Oct 02 21:15:16 northern-nights start.sh[50278]:   File "/home/eleanor/copyparty/temp-dir-extract/pe-copyparty.1000.808958.0/copyparty/tcpsrv.py", line 308, in _listen
+Oct 02 21:15:16 northern-nights start.sh[50278]:     os.chown(tf, -1, uds_gid)
+Oct 02 21:15:16 northern-nights start.sh[50278]:     ~~~~~~~~^^^^^^^^^^^^^^^^^
+Oct 02 21:15:16 northern-nights start.sh[50278]: PermissionError: [Errno 1] Operation not permitted: '/run/user/1000/party.sock.50278'
+Oct 02 21:15:16 northern-nights start.sh[50278]: copyparty v1.19.9 "usernames" (2025-09-15)
+Oct 02 21:15:16 northern-nights start.sh[50278]:   CPython v3.13.5 on Linux64 6.12.48 [GCC 14.2.0]
+Oct 02 21:15:16 northern-nights start.sh[50278]:    sqlite 3.46.1*1 | jinja 2.11.3 | pyftpd 1.5.10 | tftp 0.4.0
+Oct 02 21:15:16 northern-nights start.sh[50278]: warning: ssl module does not exist; cannot enable https
+Oct 02 21:15:16 northern-nights start.sh[50278]: 2025-10-02
+Oct 02 21:15:16 northern-nights start.sh[50278]: 21:15:16.747 root                   LOG: opening sessions-db /home/eleanor/.config/copyparty/sessions.db
+Oct 02 21:15:16 northern-nights start.sh[50278]: 21:15:16.754 auth                   LOG: loaded 1 config files:
+Oct 02 21:15:16 northern-nights start.sh[50278]: └/home/eleanor/copyparty/copyparty.conf
+Oct 02 21:15:16 northern-nights start.sh[50278]: 21:15:16.798 auth                   LOG: volumes and permissions:
+Oct 02 21:15:16 northern-nights start.sh[50278]: "/"  /home/eleanor/copyparty/root
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    read:  everybody
+Oct 02 21:15:16 northern-nights start.sh[50278]: |   write:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    move:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |  delete:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    dots:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |     get:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |   upGet:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    html:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |  uadmin:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: "/conf"  /home/eleanor/copyparty
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    read:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |   write:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    move:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |  delete:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    dots:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |     get:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |   upGet:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    html:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |  uadmin:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: "/discord-mco"  /mnt/additionaldocs/eleanors-files/mco-discord-archive
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    read:  everybody
+Oct 02 21:15:16 northern-nights start.sh[50278]: |   write:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    move:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |  delete:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    dots:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |     get:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |   upGet:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    html:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |  uadmin:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: "/additionaldocs"  /mnt/additionaldocs/eleanors-files
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    read:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |   write:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    move:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |  delete:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    dots:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: |     get:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |   upGet:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |    html:  --none--
+Oct 02 21:15:16 northern-nights start.sh[50278]: |  uadmin:  eleanor
+Oct 02 21:15:16 northern-nights start.sh[50278]: 21:15:16.798 auth                   BTW: hint: enable searching and upload-undo with argument -e2dsa
+Oct 02 21:15:16 northern-nights start.sh[50278]: 21:15:16.798 auth                   BTW: hint: enable upload deduplication with --dedup (but see readme for consequences)
+Oct 02 21:15:16 northern-nights start.sh[50278]: 21:15:16.799 root                   LOG: max clients: 1024
+Oct 02 21:15:16 northern-nights start.sh[50278]: 21:15:16.799 tcpsrv                 LOG:
+Oct 02 21:15:16 northern-nights start.sh[50278]:   NOTE: this crash may be due to a unix-socket bug; try --rm-sck
+Oct 02 21:15:16 northern-nights systemd[1503]: copyparty.service: Main process exited, code=exited, status=1/FAILURE
+Oct 02 21:15:16 northern-nights systemd[1503]: copyparty.service: Failed with result 'exit-code'.
